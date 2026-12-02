@@ -137,13 +137,13 @@ Scanner de portas em Rust sem crates externas — thread pool manual, banner gra
 <summary><b>🛡️ Detecção · SOC · Resposta a Incidentes</b></summary>
 <br/>
 
-| Projeto | Descrição | Stack |
-|:--|:--|:--|
-| [threat-hunt-toolkit](https://github.com/Luca-css/threat-hunt-toolkit) | Hunting de IOCs em Windows: processos, registro, rede e tarefas agendadas, com relatório por severidade | `Python` |
-| [log-analyzer](https://github.com/Luca-css/log-analyzer) | Análise de Event Log: brute force, escalação de privilégio, movimento lateral e abuso de LOLBAS | `Python` |
-| [ransomware-detector](https://github.com/Luca-css/ransomware-detector) | Monitor comportamental: taxa de criptografia, renomeação em massa, exclusão de shadow copies | `Python` |
-| [incident-response-toolkit](https://github.com/Luca-css/incident-response-toolkit) | Triagem forense automatizada: processos, conexões, autoruns, eventos e pacote de evidências | `Python` |
-| [soc-automation-scripts](https://github.com/Luca-css/soc-automation-scripts) | Automações de SOC, incluindo detector de brute force | `Python` |
+| Projeto | Descrição | Stack | CI |
+|:--|:--|:--|:--:|
+| [threat-hunt-toolkit](https://github.com/Luca-css/threat-hunt-toolkit) | Hunting de IOCs em Windows: processos, registro, rede e tarefas agendadas, com relatório por severidade | `Python` | [![CI](https://github.com/Luca-css/threat-hunt-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/threat-hunt-toolkit/actions) |
+| [log-analyzer](https://github.com/Luca-css/log-analyzer) | Análise de Event Log: brute force, escalação de privilégio, movimento lateral e abuso de LOLBAS | `Python` | [![CI](https://github.com/Luca-css/log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/log-analyzer/actions) |
+| [ransomware-detector](https://github.com/Luca-css/ransomware-detector) | Monitor comportamental: taxa de criptografia, renomeação em massa, exclusão de shadow copies | `Python` | [![CI](https://github.com/Luca-css/ransomware-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/ransomware-detector/actions) |
+| [incident-response-toolkit](https://github.com/Luca-css/incident-response-toolkit) | Triagem forense automatizada: processos, conexões, autoruns, eventos e pacote de evidências | `PowerShell` | [![CI](https://github.com/Luca-css/incident-response-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/incident-response-toolkit/actions) |
+| [soc-automation-scripts](https://github.com/Luca-css/soc-automation-scripts) | Detector de brute force em logs de autenticação do Windows | `Python` | [![CI](https://github.com/Luca-css/soc-automation-scripts/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/soc-automation-scripts/actions) |
 
 </details>
 
@@ -151,13 +151,13 @@ Scanner de portas em Rust sem crates externas — thread pool manual, banner gra
 <summary><b>🔐 Hardening · Auditoria · Compliance</b></summary>
 <br/>
 
-| Projeto | Descrição | Stack |
-|:--|:--|:--|
-| [ad-hardening-toolkit](https://github.com/Luca-css/ad-hardening-toolkit) | Auditoria de Active Directory: GPOs, audit policy e misconfigurations | `PowerShell` |
-| [windows-security-auditor](https://github.com/Luca-css/windows-security-auditor) | Auditoria de segurança Windows com score 0–100 e relatório | `PowerShell` `Python` |
-| [firewall-audit](https://github.com/Luca-css/firewall-audit) | Regras permissivas, portas críticas expostas, nota A–F e relatório HTML | `PowerShell` |
-| [patch-compliance-checker](https://github.com/Luca-css/patch-compliance-checker) | KBs vs baseline crítico (EternalBlue, PrintNightmare, BlackLotus) — HTML + CSV | `PowerShell` |
-| [linux-hardening-toolkit](https://github.com/Luca-css/linux-hardening-toolkit) | Hardening baseado em CIS Benchmarks com auditoria e score 0–100 | `Bash` `Python` |
+| Projeto | Descrição | Stack | CI |
+|:--|:--|:--|:--:|
+| [ad-hardening-toolkit](https://github.com/Luca-css/ad-hardening-toolkit) | Auditoria de Active Directory: GPOs, audit policy e misconfigurations | `PowerShell` | [![CI](https://github.com/Luca-css/ad-hardening-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/ad-hardening-toolkit/actions) |
+| [windows-security-auditor](https://github.com/Luca-css/windows-security-auditor) | Auditoria de configuração Windows com score 0–100 e relatório de acessos | `PowerShell` `Python` | [![CI](https://github.com/Luca-css/windows-security-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/windows-security-auditor/actions) |
+| [firewall-audit](https://github.com/Luca-css/firewall-audit) | Regras permissivas, portas críticas expostas, nota A–F e relatório HTML | `PowerShell` | [![CI](https://github.com/Luca-css/firewall-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/firewall-audit/actions) |
+| [patch-compliance-checker](https://github.com/Luca-css/patch-compliance-checker) | KBs vs baseline crítico (EternalBlue, PrintNightmare, BlackLotus) — HTML + CSV | `PowerShell` | [![CI](https://github.com/Luca-css/patch-compliance-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/patch-compliance-checker/actions) |
+| [linux-hardening-toolkit](https://github.com/Luca-css/linux-hardening-toolkit) | Hardening baseado em CIS Benchmarks com auditoria e score 0–100 | `Bash` `Python` | [![CI](https://github.com/Luca-css/linux-hardening-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/linux-hardening-toolkit/actions) |
 
 </details>
 
@@ -165,15 +165,15 @@ Scanner de portas em Rust sem crates externas — thread pool manual, banner gra
 <summary><b>🖥️ Infraestrutura · Monitoramento · Sistemas</b></summary>
 <br/>
 
-| Projeto | Descrição | Stack |
-|:--|:--|:--|
-| [infra-monitor-kt](https://github.com/Luca-css/infra-monitor-kt) | Dashboard de infraestrutura com Ktor e coroutines, métricas reais e alertas | `Kotlin` |
-| [network-monitor](https://github.com/Luca-css/network-monitor) | Latência, perda de pacotes e banda em tempo real via WebSocket | `Node.js` |
-| [rack-manager](https://github.com/Luca-css/rack-manager) | DCIM: diagrama visual de rack 42U, CRUD de ativos, cabeamento e API REST | `PHP` `MySQL` |
-| [server-dashboard](https://github.com/Luca-css/server-dashboard) | Monitoramento de servidores Windows/Linux com API REST | `Python` `PHP` |
-| [infra-inventory](https://github.com/Luca-css/infra-inventory) | Inventário de hardware, software, serviços, usuários e rede | `Python` |
-| [sql-report-generator](https://github.com/Luca-css/sql-report-generator) | Relatórios HTML a partir de queries SQL Server via configuração JSON | `Python` `PHP` |
-| [it-ops-toolkit](https://github.com/Luca-css/it-ops-toolkit) | Health check e relatórios para suporte N2/N3 | `Python` |
+| Projeto | Descrição | Stack | CI |
+|:--|:--|:--|:--:|
+| [infra-monitor-kt](https://github.com/Luca-css/infra-monitor-kt) | Dashboard de infraestrutura com Ktor e coroutines, métricas reais e alertas | `Kotlin` | [![CI](https://github.com/Luca-css/infra-monitor-kt/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/infra-monitor-kt/actions) |
+| [network-monitor](https://github.com/Luca-css/network-monitor) | Latência, perda de pacotes e banda em tempo real via WebSocket | `Node.js` | [![CI](https://github.com/Luca-css/network-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/network-monitor/actions) |
+| [rack-manager](https://github.com/Luca-css/rack-manager) | DCIM: diagrama visual de rack 42U, CRUD de ativos, cabeamento e API REST | `PHP` `MySQL` | [![CI](https://github.com/Luca-css/rack-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/rack-manager/actions) |
+| [server-dashboard](https://github.com/Luca-css/server-dashboard) | Monitoramento de servidores Windows com métricas em tempo real e API JSON | `PHP` | [![CI](https://github.com/Luca-css/server-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/server-dashboard/actions) |
+| [infra-inventory](https://github.com/Luca-css/infra-inventory) | Inventário de hardware, software, serviços, usuários e rede | `PowerShell` | [![CI](https://github.com/Luca-css/infra-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/infra-inventory/actions) |
+| [sql-report-generator](https://github.com/Luca-css/sql-report-generator) | Relatórios HTML/CSV a partir de queries SQL Server, com proteção contra CSV injection | `PHP` | [![CI](https://github.com/Luca-css/sql-report-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/sql-report-generator/actions) |
+| [it-ops-toolkit](https://github.com/Luca-css/it-ops-toolkit) | Health check de servidores com classificação OK/alerta/crítico para suporte N2/N3 | `Python` | [![CI](https://github.com/Luca-css/it-ops-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Luca-css/it-ops-toolkit/actions) |
 
 </details>
 
