@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2200&pause=700&color=00D4FF&center=true&vCenter=true&width=720&lines=root%40localhost%3A~%23+whoami;Analista+de+TI+N3+%7C+Cibersegurança+%7C+Automação;Go+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+PowerShell;SOC+%7C+Detecção+%7C+Resposta+a+Incidentes+%7C+Hardening;Construindo+ferramentas+que+rodam+em+produção)](https://github.com/Luca-css)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2200&pause=700&color=00D4FF&center=true&vCenter=true&width=720&lines=root%40localhost%3A~%23+whoami;Analista+de+TI+N2+%7C+Cibersegurança+%7C+Automação;Go+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+PowerShell;SOC+%7C+Detecção+%7C+Resposta+a+Incidentes+%7C+Hardening;Construindo+ferramentas+que+rodam+em+produção)](https://github.com/Luca-css)
 
 [![Portfolio](https://img.shields.io/badge/Portfólio-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=0d1117)](https://luca-css.github.io)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-candido-0571b2407/)&nbsp;
@@ -20,7 +20,7 @@
 
 ```yaml
 nome:     Lucas Santos
-cargo:    Analista de TI N3 — Sênior
+cargo:    Analista de TI N2 — Sênior
 foco:     Cibersegurança · Automação · Engenharia de Sistemas
 local:    Brasil 🇧🇷
 
